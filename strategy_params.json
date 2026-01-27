@@ -1,0 +1,9 @@
+{
+    "tp_dist_mult": 5,
+    "sl_dist_mult": 7,
+    "target_profit_pct": 0.0025,
+    "macd_fast": 12,
+    "macd_slow": 26,
+    "macd_signal": 9,
+    "max_spread": 2.0
+}

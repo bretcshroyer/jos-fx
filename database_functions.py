@@ -13,10 +13,18 @@ def create_database(df):
         instrument TEXT,
         granularity TEXT,
         volume REAL,
-        o TEXT,
-        h TEXT,
-        l TEXT,
-        c TEXT,
+        mid_o TEXT,
+        mid_h TEXT,
+        mid_l TEXT,
+        mid_c TEXT,
+        bid_o TEXT,
+        bid_h TEXT,
+        bid_l TEXT,
+        bid_c TEXT,
+        ask_o TEXT,
+        ask_h TEXT,
+        ask_l TEXT,
+        ask_c TEXT,
         PRIMARY KEY (time, instrument, granularity)
     )
     '''
@@ -37,11 +45,36 @@ def save_data(df):
 
     conn = sqlite3.connect('tickdata.db')
     cursor = conn.cursor()
+    
+    # Ensure the table exists with the correct schema
+    create_table_query = '''
+    CREATE TABLE IF NOT EXISTS price_data (
+        time TEXT,
+        instrument TEXT,
+        granularity TEXT,
+        volume REAL,
+        mid_o TEXT,
+        mid_h TEXT,
+        mid_l TEXT,
+        mid_c TEXT,
+        bid_o TEXT,
+        bid_h TEXT,
+        bid_l TEXT,
+        bid_c TEXT,
+        ask_o TEXT,
+        ask_h TEXT,
+        ask_l TEXT,
+        ask_c TEXT,
+        PRIMARY KEY (time, instrument, granularity)
+    )
+    '''
+    cursor.execute(create_table_query)
+
     df.to_sql('temp_table', con=conn, index=False, if_exists='replace')
       
     cursor.execute('''
-    INSERT OR IGNORE INTO price_data (time, instrument, granularity, volume, o, h, l, c)
-    SELECT time, instrument, granularity, volume, o, h, l, c
+    INSERT OR IGNORE INTO price_data (time, instrument, granularity, volume, mid_o, mid_h, mid_l, mid_c, bid_o, bid_h, bid_l, bid_c, ask_o, ask_h, ask_l, ask_c)
+    SELECT time, instrument, granularity, volume, mid_o, mid_h, mid_l, mid_c, bid_o, bid_h, bid_l, bid_c, ask_o, ask_h, ask_l, ask_c
     FROM temp_table
     ''')
 

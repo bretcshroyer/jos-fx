@@ -1,0 +1,74 @@
+import oandapyV20
+import oandapyV20.endpoints.instruments as instruments
+import oandapyV20.endpoints.orders as orders
+import oandapyV20.endpoints.accounts as accounts
+import oandapyV20.endpoints.pricing as pricing
+import oandapyV20.endpoints.positions as positions
+import oandapyV20.endpoints.trades as trades
+import configparser
+import pandas as pd
+import logging
+
+class OandaClient:
+    def __init__(self, config_path='../config/config_v20.ini'):
+        config = configparser.ConfigParser()
+        config.read(config_path)
+        self.account_id = config['oanda']['account_id']
+        self.access_token = config['oanda']['api_key']
+        self.client = oandapyV20.API(access_token=self.access_token)
+        logging.info(f"OandaClient initialized for account: {self.account_id}")
+
+    def request(self, endpoint):
+        try:
+            return self.client.request(endpoint)
+        except Exception as e:
+            logging.error(f"API Request failed: {e}")
+            raise
+
+    def get_account_summary(self):
+        r = accounts.AccountSummary(self.account_id)
+        self.request(r)
+        return r.response['account']
+
+    def get_pricing(self, instruments_list):
+        params = {"instruments": ",".join(instruments_list)}
+        r = pricing.PricingInfo(self.account_id, params=params)
+        self.request(r)
+        return {price['instrument']: price for price in r.response['prices']}
+
+    def get_candles(self, instrument, granularity, count=50):
+        params = {"granularity": granularity, "count": count, "price": "MBA"}
+        r = instruments.InstrumentsCandles(instrument, params=params)
+        self.request(r)
+        return r.response['candles']
+
+    def get_open_positions(self):
+        r = positions.OpenPositions(self.account_id)
+        self.request(r)
+        return r.response['positions']
+
+    def get_open_trades(self):
+        r = trades.OpenTrades(self.account_id)
+        self.request(r)
+        return r.response['trades']
+
+    def create_market_order(self, instrument, units, tp_price=None, sl_price=None, price_bound=None):
+        order_data = {
+            "order": {
+                "type": "MARKET",
+                "instrument": instrument,
+                "units": str(units),
+                "timeInForce": "FOK",
+                "positionFill": "DEFAULT"
+            }
+        }
+        if tp_price:
+            order_data["order"]["takeProfitOnFill"] = {"price": f"{tp_price:.5f}"}
+        if sl_price:
+            order_data["order"]["stopLossOnFill"] = {"price": f"{sl_price:.5f}"}
+        if price_bound:
+            order_data["order"]["priceBound"] = f"{price_bound:.5f}"
+
+        r = orders.OrderCreate(self.account_id, data=order_data)
+        self.request(r)
+        return r.response
