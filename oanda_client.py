@@ -10,13 +10,15 @@ import pandas as pd
 import logging
 
 class OandaClient:
-    def __init__(self, config_path='../config/config_v20.ini'):
+    def __init__(self, config_path='../config/config_v20.ini', config_section='oanda-demo'):
         config = configparser.ConfigParser()
         config.read(config_path)
-        self.account_id = config['oanda']['account_id']
-        self.access_token = config['oanda']['api_key']
+        if config_section not in config:
+             raise ValueError(f"Section {config_section} not found in {config_path}")
+        self.account_id = config[config_section]['account_id']
+        self.access_token = config[config_section]['api_key']
         self.client = oandapyV20.API(access_token=self.access_token)
-        logging.info(f"OandaClient initialized for account: {self.account_id}")
+        logging.info(f"OandaClient initialized for account: {self.account_id} using section: {config_section}")
 
     def request(self, endpoint):
         try:
@@ -52,6 +54,12 @@ class OandaClient:
         self.request(r)
         return r.response['trades']
 
+    def create_order(self, order_data):
+        """Generic order creation method"""
+        r = orders.OrderCreate(self.account_id, data=order_data)
+        self.request(r)
+        return r.response
+
     def create_market_order(self, instrument, units, tp_price=None, sl_price=None, price_bound=None):
         order_data = {
             "order": {
@@ -69,6 +77,4 @@ class OandaClient:
         if price_bound:
             order_data["order"]["priceBound"] = f"{price_bound:.5f}"
 
-        r = orders.OrderCreate(self.account_id, data=order_data)
-        self.request(r)
-        return r.response
+        return self.create_order(order_data)

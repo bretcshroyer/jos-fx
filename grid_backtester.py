@@ -150,10 +150,16 @@ if __name__ == "__main__":
     
     backtester = GridBacktester()
     # User's reversed directions: Short EUR/USD, Long EUR/JPY, Short USD/JPY
-    backtester.add_grid("EUR_USD", base_price=1.2000, rung_spacing_pips=5, direction='SHORT')
-    backtester.add_grid("EUR_JPY", base_price=150.00, rung_spacing_pips=5, direction='LONG')
-    backtester.add_grid("USD_JPY", base_price=160.00, rung_spacing_pips=5, direction='SHORT')
     
+    #backtester.add_grid("EUR_USD", base_price=1.2000, rung_spacing_pips=5, direction='SHORT')
+    #backtester.add_grid("EUR_JPY", base_price=150.00, rung_spacing_pips=5, direction='LONG')
+    #backtester.add_grid("USD_JPY", base_price=160.00, rung_spacing_pips=5, direction='SHORT')
+    
+    backtester.add_grid("EUR_USD", base_price=1.0000, rung_spacing_pips=5, direction='LONG')
+    backtester.add_grid("EUR_JPY", base_price=185.00, rung_spacing_pips=5, direction='SHORT')
+    backtester.add_grid("USD_JPY", base_price=140.00, rung_spacing_pips=5, direction='LONG')
+    
+
     results = backtester.run(df_merged)
     
     if not results.empty:

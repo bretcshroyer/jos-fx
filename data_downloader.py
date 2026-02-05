@@ -87,8 +87,8 @@ def download_range(client, instrument, granularity, start_date, end_date):
 if __name__ == "__main__":
     config = configparser.ConfigParser()
     config.read('../config/config_v20.ini')
-    accountID = config['oanda']['account_id']
-    access_token = config['oanda']['api_key']
+    accountID = config['oanda-demo']['account_id']
+    access_token = config['oanda-demo']['api_key']
     client = oandapyV20.API(access_token=access_token)
     
     instrument_list = ["USD_JPY", "EUR_JPY"]

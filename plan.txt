@@ -1,25 +1,35 @@
-1. each minute, look at MACD 5 minutes
-2. if no position, then
-    1. if MACD cross, enter new position
-    2. set TSL at 2x spread
-3. if position open, do nothing
+For this task, we will use the config "oanda-demo" in the config_v20.ini file.
+    - for security reasons, it is best to continue using this remote config file
+Do not run any code, just help me plan and write the code.
+This routine should be named grid_setup.py
+This routine, when run, will place the orders at OANDA via the v20 API.
 
-build a folder structure of png files
-dimensions of the past:
-1. granularity
-2. size of window
 
-Future outcomes:
-1. up
-2. sideways
-3. whipsaw
-4. down
+Our goal is to build a grid trading routine to manage a single forex pair.
+At initiation, we will set up a grid of buy (or sell) orders around the current market price
+- for the remainder of this doc I will refer only to the buy case, but we need to consider that this routine also needs to work in the short direction
+- below the current price, we will place limit buy orders
+- above the current price, we will place stop buy orders
+- all order will have the same target profit in pips, and no stop loss
+- if the spread if greater than a given threshold for the pair, we will not place any orders
+- the distance between orders will be a given number of pips
+    - the pip value varies by instrument.  Hard-code the pip value for the three pairs mentioned above
+    -EUR_USD: 0.0001
+    -USD_JPY: 0.01
+    -EUR_GBP: 0.0001
+    -for any other pair, cause an error
+- the size of each order must be different
+    -there will be a defined target order size.  Set the size of the order closest to the current price equal to 150% of this size
+    -then moving away from the current rung, one up, one down, reduce the size by 1 unit each time (eg. 1000, 999, 998, etc.)
+    -do not attempt to place an order with position size of 0 or less
 
-Classify images on various timeframes each minute
+Inputs to the routine will be:
+- instrument
+- direction (LONG or SHORT)
+- target profit in pips
+- Max spread threshold in pips
+- Grid minimum price
+- Grid maximum price
+- Grid spacing in pips
+- target order size 
 
-Then enter a position if signal says up in near term, and mid, and long.
-stay in position if not reached goal and not in down indication
-Target +0.25% for each trade
-exit  trade if it's stale and target not reached and prognosis is now down or whipsaw
-
-repeat during the day unless daily result is -0.5%
