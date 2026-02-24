@@ -1,5 +1,6 @@
 import logging
 import sys
+import json
 from oanda_client import OandaClient
 import grid_db_manager
 
@@ -10,7 +11,8 @@ logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(
 PIP_VALUES = {
     'EUR_USD': 0.0001,
     'USD_JPY': 0.01,
-    'EUR_GBP': 0.0001
+    'EUR_GBP': 0.0001,
+    'EUR_JPY': 0.01
 }
 
 DRY_RUN = True  # Set to False to actually place orders
@@ -113,12 +115,6 @@ def setup_grid(instrument, direction, tp_pips, max_spread_pips, grid_min, grid_m
         order_type = ""
         if is_long:
             order_type = "MARKET_IF_TOUCHED" if price < mid else "STOP"
-            # OANDA V20 uses LIMIT for 'restored' orders below/above? 
-            # Actually OANDA V20 standard:
-            # BUY LIMIT: price < current
-            # BUY STOP: price > current
-            # SELL LIMIT: price > current
-            # SELL STOP: price < current
             if price < mid:
                 order_type = "LIMIT"
             else:
@@ -154,21 +150,37 @@ def setup_grid(instrument, direction, tp_pips, max_spread_pips, grid_min, grid_m
                 logging.error(f"Failed to place order at {price:.5f}: {e}")
 
 if __name__ == "__main__":
-    # Sample inputs based on requirements
-    # These would normally come from command line or a main script
-    config = {
-        'instrument': 'EUR_USD',
-        'direction': 'SHORT',
-        'target_profit_pips': 7,
-        'max_spread_pips': 4,
-        'grid_min': 1.1500,
-        'grid_max': 1.1900,
-        'spacing_pips': 5,
-        'target_order_size': 1000
-    }
+    import os
+    
+    config_file = 'grid_definition.txt'
+    if not os.path.exists(config_file):
+        logging.error(f"Configuration file {config_file} not found.")
+        sys.exit(1)
+        
+    with open(config_file, 'r') as f:
+        try:
+            full_config = json.load(f)
+        except Exception as e:
+            logging.error(f"Failed to parse {config_file}: {e}")
+            sys.exit(1)
+            
+    # Check if instrument is passed as argument
+    if len(sys.argv) > 1:
+        instrument = sys.argv[1]
+    else:
+        print("Available instruments in config:")
+        for inst in full_config.keys():
+            print(f" - {inst}")
+        instrument = input("Enter instrument to setup: ").strip()
+        
+    if instrument not in full_config:
+        logging.error(f"Instrument {instrument} not found in {config_file}")
+        sys.exit(1)
+        
+    config = full_config[instrument]
     
     setup_grid(
-        instrument=config['instrument'],
+        instrument=instrument,
         direction=config['direction'],
         tp_pips=config['target_profit_pips'],
         max_spread_pips=config['max_spread_pips'],

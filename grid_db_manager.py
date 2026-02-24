@@ -11,7 +11,8 @@ DB_NAME = 'oanda_grid.db'
 PIP_VALUES = {
     'EUR_USD': 0.0001,
     'USD_JPY': 0.01,
-    'EUR_GBP': 0.0001
+    'EUR_GBP': 0.0001,
+    'EUR_JPY': 0.01
 }
 
 def get_pip_value(instrument):
@@ -32,9 +33,9 @@ def init_db():
                 id INTEGER PRIMARY KEY AUTOINCREMENT,
                 instrument TEXT NOT NULL,
                 direction TEXT NOT NULL,
-                price REAL NOT NULL,
+                price DECIMAL(10, 5) NOT NULL,
                 units INTEGER NOT NULL,
-                tp_price REAL,
+                tp_price DECIMAL(10, 5),
                 order_id TEXT,
                 created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
                 updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
@@ -46,7 +47,7 @@ def init_db():
         columns = [column[1] for column in cursor.fetchall()]
         if 'tp_price' not in columns:
             logging.info("Adding tp_price column to grid_orders table.")
-            cursor.execute("ALTER TABLE grid_orders ADD COLUMN tp_price REAL")
+            cursor.execute("ALTER TABLE grid_orders ADD COLUMN tp_price DECIMAL(10, 5)")
             
         conn.commit()
     logging.info(f"Database {DB_NAME} initialized.")
@@ -54,6 +55,10 @@ def init_db():
 def add_grid_order(instrument, direction, price, units, tp_price=None, order_id=None):
     """Adds a new grid order record to the database."""
     now = datetime.now().isoformat()
+    price = round(float(price), 5)
+    if tp_price is not None:
+        tp_price = round(float(tp_price), 5)
+        
     with get_connection() as conn:
         cursor = conn.cursor()
         cursor.execute('''
@@ -79,8 +84,8 @@ def sync_grid_orders(client, instrument, tp_pips=None):
     db_orders = get_grid_orders(instrument)
     oanda_orders = client.get_pending_orders(instrument)
     
-    # Map OANDA orders by rounded price
-    oanda_prices = {round(float(o['price']), 4): o for o in oanda_orders if 'price' in o}
+    # Map OANDA orders by rounded price (using 5 decimal places for grid accuracy)
+    oanda_prices = {round(float(o['price']), 5): o for o in oanda_orders if 'price' in o}
     
     logging.info(f"Syncing grid for {instrument}. DB orders: {len(db_orders)}, OANDA pending: {len(oanda_orders)}")
     
@@ -90,9 +95,9 @@ def sync_grid_orders(client, instrument, tp_pips=None):
     pip_value = get_pip_value(instrument)
     
     for db_order in db_orders:
-        price = round(db_order['price'], 4)
+        price = round(db_order['price'], 5)
         if price not in oanda_prices:
-            logging.info(f"Missing order on OANDA for {instrument} at {price:.4f}. Recreating...")
+            logging.info(f"Missing order on OANDA for {instrument} at {price:.5f}. Recreating...")
             
             # Recreate the order
             units = db_order['units']
@@ -102,15 +107,15 @@ def sync_grid_orders(client, instrument, tp_pips=None):
             # If tp_price is missing in DB, calculate it from tp_pips
             if not tp_price and tp_pips is not None:
                 is_long = units > 0
-                tp_price = price + (tp_pips * pip_value) if is_long else price - (tp_pips * pip_value)
+                tp_price = round(price + (tp_pips * pip_value) if is_long else price - (tp_pips * pip_value), 5)
                 logging.info(f"Calculated TP price: {tp_price:.5f} ({tp_pips} pips)")
 
             # Determine order type (LIMIT or STOP)
             is_long = units > 0
             if is_long:
-                order_type = "LIMIT" if price < mid_price else "STOP"
+                order_type = "LIMIT" if price < mid_price else "MARKET_IF_TOUCHED"
             else:
-                order_type = "LIMIT" if price > mid_price else "STOP"
+                order_type = "LIMIT" if price > mid_price else "MARKET_IF_TOUCHED"
                 
             order_data = {
                 "order": {
@@ -130,7 +135,10 @@ def sync_grid_orders(client, instrument, tp_pips=None):
                 new_order_id = response.get('orderCreateTransaction', {}).get('id')
                 logging.info(f"Successfully recreated order at {price:.4f}, new ID: {new_order_id}")
                 
-                # Update DB with new order_id and calculated tp_price
+                # Update DB with new order_id and calculated tp_price (rounded to 5 decimals)
+                if tp_price is not None:
+                    tp_price = round(float(tp_price), 5)
+                    
                 with get_connection() as conn:
                     cursor = conn.cursor()
                     cursor.execute('UPDATE grid_orders SET order_id = ?, tp_price = ?, updated_at = ? WHERE id = ?', 
