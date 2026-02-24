@@ -7,6 +7,19 @@ logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(
 
 DB_NAME = 'oanda_grid.db'
 
+# Constants for pip calculation (matching grid_setup.py)
+PIP_VALUES = {
+    'EUR_USD': 0.0001,
+    'USD_JPY': 0.01,
+    'EUR_GBP': 0.0001
+}
+
+def get_pip_value(instrument):
+    if instrument not in PIP_VALUES:
+        logging.warning(f"Instrument {instrument} not in PIP_VALUES, defaulting to 0.0001")
+        return 0.0001
+    return PIP_VALUES[instrument]
+
 def get_connection():
     return sqlite3.connect(DB_NAME)
 
@@ -58,7 +71,7 @@ def get_grid_orders(instrument):
         cursor.execute('SELECT * FROM grid_orders WHERE instrument = ?', (instrument,))
         return [dict(row) for row in cursor.fetchall()]
 
-def sync_grid_orders(client, instrument):
+def sync_grid_orders(client, instrument, tp_pips=None):
     """
     Examines current OANDA pending orders and compares them to the grid_orders in the database.
     If an order exists in the DB but not on OANDA, it recreates it.
@@ -74,6 +87,7 @@ def sync_grid_orders(client, instrument):
     # Get current market price to determine order type
     prices = client.get_pricing([instrument])
     mid_price = (float(prices[instrument]['bids'][0]['price']) + float(prices[instrument]['asks'][0]['price'])) / 2
+    pip_value = get_pip_value(instrument)
     
     for db_order in db_orders:
         price = round(db_order['price'], 4)
@@ -85,6 +99,12 @@ def sync_grid_orders(client, instrument):
             direction = db_order['direction']
             tp_price = db_order['tp_price']
             
+            # If tp_price is missing in DB, calculate it from tp_pips
+            if not tp_price and tp_pips is not None:
+                is_long = units > 0
+                tp_price = price + (tp_pips * pip_value) if is_long else price - (tp_pips * pip_value)
+                logging.info(f"Calculated TP price: {tp_price:.5f} ({tp_pips} pips)")
+
             # Determine order type (LIMIT or STOP)
             is_long = units > 0
             if is_long:
@@ -110,11 +130,11 @@ def sync_grid_orders(client, instrument):
                 new_order_id = response.get('orderCreateTransaction', {}).get('id')
                 logging.info(f"Successfully recreated order at {price:.4f}, new ID: {new_order_id}")
                 
-                # Update DB with new order_id
+                # Update DB with new order_id and calculated tp_price
                 with get_connection() as conn:
                     cursor = conn.cursor()
-                    cursor.execute('UPDATE grid_orders SET order_id = ?, updated_at = ? WHERE id = ?', 
-                                 (new_order_id, datetime.now().isoformat(), db_order['id']))
+                    cursor.execute('UPDATE grid_orders SET order_id = ?, tp_price = ?, updated_at = ? WHERE id = ?', 
+                                 (new_order_id, tp_price, datetime.now().isoformat(), db_order['id']))
                     conn.commit()
             except Exception as e:
                 logging.error(f"Failed to recreate order at {price:.4f}: {e}")
