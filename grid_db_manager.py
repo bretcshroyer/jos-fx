@@ -84,8 +84,8 @@ def sync_grid_orders(client, instrument, tp_pips=None):
     db_orders = get_grid_orders(instrument)
     oanda_orders = client.get_pending_orders(instrument)
     
-    # Map OANDA orders by rounded price (using 5 decimal places for grid accuracy)
-    oanda_prices = {round(float(o['price']), 5): o for o in oanda_orders if 'price' in o}
+    # Map OANDA orders by integer unit size (unit size is unique for each grid rung)
+    oanda_units = {int(o['units']): o for o in oanda_orders}
     
     logging.info(f"Syncing grid for {instrument}. DB orders: {len(db_orders)}, OANDA pending: {len(oanda_orders)}")
     
@@ -95,9 +95,10 @@ def sync_grid_orders(client, instrument, tp_pips=None):
     pip_value = get_pip_value(instrument)
     
     for db_order in db_orders:
-        price = round(db_order['price'], 5)
-        if price not in oanda_prices:
-            logging.info(f"Missing order on OANDA for {instrument} at {price:.5f}. Recreating...")
+        units = db_order['units']
+        price = db_order['price']
+        if units not in oanda_units:
+            logging.info(f"Missing order on OANDA for {instrument} with {units} units (Price: {price:.5f}). Recreating...")
             
             # Recreate the order
             units = db_order['units']
@@ -147,7 +148,7 @@ def sync_grid_orders(client, instrument, tp_pips=None):
             except Exception as e:
                 logging.error(f"Failed to recreate order at {price:.4f}: {e}")
         else:
-            logging.debug(f"Order for {instrument} at {price:.4f} already exists on OANDA.")
+            logging.debug(f"Order for {instrument} with {units} units already exists on OANDA.")
 
 if __name__ == "__main__":
     init_db()
