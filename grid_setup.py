@@ -14,7 +14,7 @@ PIP_VALUES = {
 }
 
 DRY_RUN = True  # Set to False to actually place orders
-
+# if there are some orders already live, and orders are manually deleted, this will repopulate the database with the entries needed to recreate 
 def get_pip_value(instrument):
     if instrument not in PIP_VALUES:
         logging.error(f"Instrument {instrument} not supported. Supported: {list(PIP_VALUES.keys())}")
