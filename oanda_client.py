@@ -78,3 +78,12 @@ class OandaClient:
             order_data["order"]["priceBound"] = f"{price_bound:.5f}"
 
         return self.create_order(order_data)
+
+    def get_pending_orders(self, instrument=None):
+        """Fetch all pending orders for an account, optionally filtered by instrument."""
+        r = orders.OrdersPending(self.account_id)
+        self.request(r)
+        pending_orders = r.response.get('orders', [])
+        if instrument:
+            pending_orders = [o for o in pending_orders if o.get('instrument') == instrument]
+        return pending_orders

@@ -1,0 +1,8 @@
+Read the contents of plan2.txt
+
+I have recently executed grid_setup.py to create the initial grid.
+grid_db_manager.py has helper code to create database entries in oanda_grid.db that tell us where all of the positions should be.  
+This has been populated with the initial grid.
+
+Now we need to put a function into grid_db_manager.py that will examine all of the positions in the database and compare to the open orders in OANDA: if there are any strike prices in the database without a matching open order in OANDA, we should create a new open order in OANDA for that strike price. We should round the price to the nearest 0.0001.
+

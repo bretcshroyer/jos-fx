@@ -1,0 +1,20 @@
+We will create a new python script called grid_db_manager.py
+
+Starting with the grid_setup.py script, we will create a grid of orders based on the parameters provided.
+If the grid_setup.py script specifies a dry run, we will not place any orders, but we will still update the database.
+If the grid_setup.py script specifies a live run, we will place the orders and update the database.
+
+The desired state of the grid should be maintained in a database:
+Database: oanda_grid.db
+Table: grid_orders
+Columns:
+    id (primary key)
+    instrument
+    direction
+    price
+    units
+    order_id
+    created_at
+    updated_at
+
+The database does not yet exist, so create the database and table.    

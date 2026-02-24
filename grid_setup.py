@@ -1,6 +1,7 @@
 import logging
 import sys
 from oanda_client import OandaClient
+import grid_db_manager
 
 # Configure logging
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
@@ -12,7 +13,7 @@ PIP_VALUES = {
     'EUR_GBP': 0.0001
 }
 
-DRY_RUN = False  # Set to False to actually place orders
+DRY_RUN = True  # Set to False to actually place orders
 
 def get_pip_value(instrument):
     if instrument not in PIP_VALUES:
@@ -23,6 +24,9 @@ def get_pip_value(instrument):
 def setup_grid(instrument, direction, tp_pips, max_spread_pips, grid_min, grid_max, spacing_pips, target_order_size):
     pip_value = get_pip_value(instrument)
     client = OandaClient(config_section='oanda-demo')
+    
+    # Initialize DB
+    grid_db_manager.init_db()
 
     # 1. Get current pricing and check spread
     prices = client.get_pricing([instrument])
@@ -139,10 +143,13 @@ def setup_grid(instrument, direction, tp_pips, max_spread_pips, grid_min, grid_m
 
         if DRY_RUN:
             logging.info(f"[DRY RUN] Would place {order_type} {direction} {units} units at {price:.5f}, TP: {tp_price:.5f}")
+            grid_db_manager.add_grid_order(instrument, direction, price, order_units, tp_price=tp_price, order_id="DRY_RUN")
         else:
             try:
                 response = client.create_order(order_data)
-                logging.info(f"Placed {order_type} order at {price:.5f}, ID: {response.get('orderCreateTransaction', {}).get('id')}")
+                order_id = response.get('orderCreateTransaction', {}).get('id')
+                logging.info(f"Placed {order_type} order at {price:.5f}, ID: {order_id}")
+                grid_db_manager.add_grid_order(instrument, direction, price, order_units, tp_price=tp_price, order_id=order_id)
             except Exception as e:
                 logging.error(f"Failed to place order at {price:.5f}: {e}")
 

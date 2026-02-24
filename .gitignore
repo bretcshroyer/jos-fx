@@ -1,4 +1,4 @@
-tickdata.db
+*.db
 __pycache__/
 backtest_results.csv
 grid_backtest_results.csv
