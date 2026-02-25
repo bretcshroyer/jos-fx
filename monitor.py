@@ -14,8 +14,8 @@ logging.basicConfig(
 )
 
 # Configuration
-INSTRUMENTS = ['EUR_USD']  # Add more instruments as needed
-INTERVAL_SECONDS = 30
+INSTRUMENTS = ['EUR_USD','EUR_JPY','USD_JPY']  # Add more instruments as needed
+INTERVAL_SECONDS = 60
 CONFIG_SECTION = 'oanda-demo' # Or 'oanda-live'
 
 def main():
