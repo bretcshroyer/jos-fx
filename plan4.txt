@@ -1,0 +1,23 @@
+It's time to take a new direction with the grid reload strategy. 
+
+Let's create a new file named grid_reload.py
+
+function one:  get_initial_activity()
+This function queries OANDA and gets the most recent 1000 entries from the transaction history.
+It then filters out any entries that are "Take Profit" entries and saves those to the database, along with the Ticket #, timestamp, and a status of "prior"
+full list of fields:
+- Ticket #
+- Type (This should be "Take Profit")
+- Market (This corresponds to the instrument, i.e. EUR/USD)
+- Units
+- Price
+- Date/Time
+- Status (This should be "prior")   
+
+funtion two: get_live_activity()
+This function queries OANDA and gets the most recent 1000 entries from the transaction history.
+It then filters out any entries that are "Take Profit" entries and saves those to the database, along with the Ticket #, timestamp, and a status of "live"
+
+function three: reload_grid()
+This function queries the database and gets all "live" entries.
+For each "live" entry, if there is a corresponding entry in grid_orders (matching by Market and Units) then make a replacement order using the same parameters as the original order.  Once the replacement order is placed, update the "live" entry in the database with the new Ticket # and timestamp, and change the status to "replaced with new ticket #" using the new ticket number.  Also update the order_id in grid_orders with the new ticket.

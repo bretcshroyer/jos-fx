@@ -5,6 +5,7 @@ import oandapyV20.endpoints.accounts as accounts
 import oandapyV20.endpoints.pricing as pricing
 import oandapyV20.endpoints.positions as positions
 import oandapyV20.endpoints.trades as trades
+import oandapyV20.endpoints.transactions as transactions
 import configparser
 import pandas as pd
 import logging
@@ -87,3 +88,24 @@ class OandaClient:
         if instrument:
             pending_orders = [o for o in pending_orders if o.get('instrument') == instrument]
         return pending_orders
+
+    def get_order_details(self, order_id):
+        """Fetch details of a specific order."""
+        r = orders.OrderDetails(self.account_id, orderID=order_id)
+        self.request(r)
+        return r.response.get('order', {})
+
+    def get_transaction_details(self, transaction_id):
+        """Fetch details of a specific transaction."""
+        r = transactions.TransactionDetails(self.account_id, transactionID=transaction_id)
+        self.request(r)
+        return r.response.get('transaction', {})
+
+    def get_transactions(self, since_id=None):
+        """Fetch account transactions since a specific ID."""
+        params = {}
+        if since_id:
+            params["id"] = str(since_id)
+        r = transactions.TransactionsSinceID(self.account_id, params=params)
+        self.request(r)
+        return r.response.get('transactions', [])

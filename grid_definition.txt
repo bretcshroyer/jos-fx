@@ -1,12 +1,12 @@
 {
     "EUR_USD": {
         "direction": "SHORT",
-        "target_profit_pips": 5,
+        "target_profit_pips": 2,
         "max_spread_pips": 4,
-        "grid_min": 1.1500,
-        "grid_max": 1.1900,
-        "spacing_pips": 4,
-        "target_order_size": 1000
+        "grid_min": 1.1702,
+        "grid_max": 1.1740,
+        "spacing_pips": 2,
+        "target_order_size": 2000
     },
     "USD_JPY": {
         "direction": "SHORT",

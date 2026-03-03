@@ -15,7 +15,7 @@ PIP_VALUES = {
     'EUR_JPY': 0.01
 }
 
-DRY_RUN = True  # Set to False to actually place orders
+DRY_RUN = False  # Set to False to actually place orders
 # if there are some orders already live, and orders are manually deleted, this will repopulate the database with the entries needed to recreate 
 def get_pip_value(instrument):
     if instrument not in PIP_VALUES:
