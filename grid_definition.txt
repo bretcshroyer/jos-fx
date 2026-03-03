@@ -3,7 +3,7 @@
         "direction": "SHORT",
         "target_profit_pips": 2,
         "max_spread_pips": 4,
-        "grid_min": 1.1702,
+        "grid_min": 1.1680,
         "grid_max": 1.1740,
         "spacing_pips": 2,
         "target_order_size": 2000

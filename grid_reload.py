@@ -38,11 +38,17 @@ def fetch_and_filter_tp_transactions(client, status_label):
         for tx in transactions:
             # Look for ORDER_FILL transactions with reason TAKE_PROFIT_ORDER
             if tx.get('type') == 'ORDER_FILL' and tx.get('reason') == 'TAKE_PROFIT_ORDER':
+                units = int(tx.get('units', 0))
+                # If TP units < 0 (selling to close), original was Long
+                # If TP units > 0 (buying to close), original was Short
+                direction = "Long" if units < 0 else "Short"
+                
                 tp_entries.append({
                     'id': tx.get('id'),
                     'type': 'Take Profit',
                     'market': tx.get('instrument'),
-                    'units': int(tx.get('units', 0)),
+                    'direction': direction,
+                    'units': units,
                     'price': tx.get('price'),
                     'timestamp': tx.get('time'),
                     'status': status_label
@@ -56,9 +62,9 @@ def fetch_and_filter_tp_transactions(client, status_label):
             cursor = conn.cursor()
             for entry in tp_entries:
                 cursor.execute('''
-                    INSERT OR IGNORE INTO grid_activity (id, type, instrument, units, price, timestamp, status)
-                    VALUES (?, ?, ?, ?, ?, ?, ?)
-                ''', (entry['id'], entry['type'], entry['market'], entry['units'], entry['price'], entry['timestamp'], entry['status']))
+                    INSERT OR IGNORE INTO grid_activity (id, type, instrument, direction, units, price, timestamp, status)
+                    VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+                ''', (entry['id'], entry['type'], entry['market'], entry['direction'], entry['units'], entry['price'], entry['timestamp'], entry['status']))
             conn.commit()
         
         logging.info(f"Saved {len(tp_entries)} Take Profit entries to database with status '{status_label}'.")
@@ -97,35 +103,36 @@ def reload_grid():
 
         for activity in live_entries:
             market = activity['instrument']
-            units = activity['units']
+            # units in grid_activity might be positive absolute values
+            abs_units = abs(activity['units'])
+            direction = activity['direction'].title()
+            is_long = direction == 'Long'
             
-            # Find matching entry in grid_orders (matching Market and -Units)
-            # If TP fill has -1000 (selling to close long), original grid order has 1000.
-            # If TP fill has 1000 (buying to close short), original grid order has -1000.
+            # Signed units for matching and replacement
+            units_to_place = abs_units if is_long else -abs_units
+            
+            # Find matching entry in grid_orders
             cursor.execute('''
                 SELECT * FROM grid_orders 
                 WHERE instrument = ? AND units = ? 
                 ORDER BY updated_at DESC LIMIT 1
-            ''', (market, -units))
+            ''', (market, units_to_place))
             
             grid_order = cursor.fetchone()
             if not grid_order:
-                logging.warning(f"No matching grid order found for {market} with {units} units.")
+                logging.warning(f"No matching grid order found for {market} with {units_to_place} units ({direction}).")
                 continue
             
             grid_order = dict(grid_order)
             
             # Re-place the order using the same parameters
-            # We need price, units, tp_price (if any)
             price = float(grid_order['price'])
             tp_price = grid_order['tp_price']
             
-            # Determine order type (same logic as grid_setup.py or sync_grid_orders)
-            # We need current market price to decide if it's LIMIT or MARKET_IF_TOUCHED
+            # Determine order type
             prices = client.get_pricing([market])
             mid_price = (float(prices[market]['bids'][0]['price']) + float(prices[market]['asks'][0]['price'])) / 2
             
-            is_long = units > 0
             if is_long:
                 order_type = "LIMIT" if price < mid_price else "MARKET_IF_TOUCHED"
             else:
@@ -135,7 +142,7 @@ def reload_grid():
                 "order": {
                     "type": order_type,
                     "instrument": market,
-                    "units": str(units),
+                    "units": str(units_to_place),
                     "price": f"{price:.5f}",
                     "timeInForce": "GTC",
                     "positionFill": "DEFAULT"
@@ -171,7 +178,7 @@ def reload_grid():
 if __name__ == "__main__":
     #grid_db_manager.init_db()
     # To run the reload cycle:
-    get_initial_activity()  # Run once to seed "prior"
-    #get_live_activity()     # Run to find new TPs
-    #reload_grid()           # Run to replace orders
+    #get_initial_activity()  # Run once to seed "prior"
+    get_live_activity()     # Run to find new TPs
+    reload_grid()           # Run to replace orders
     #pass

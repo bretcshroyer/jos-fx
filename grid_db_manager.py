@@ -60,6 +60,7 @@ def init_db():
                 id TEXT PRIMARY KEY,
                 type TEXT NOT NULL,
                 instrument TEXT NOT NULL,
+                direction TEXT NOT NULL,
                 units INTEGER NOT NULL,
                 price DECIMAL(10, 5) NOT NULL,
                 timestamp TIMESTAMP NOT NULL,
@@ -72,6 +73,12 @@ def init_db():
         if 'tp_price' not in columns:
             logging.info("Adding tp_price column to grid_orders table.")
             cursor.execute("ALTER TABLE grid_orders ADD COLUMN tp_price DECIMAL(10, 5)")
+        # Check if direction column exists in grid_activity
+        cursor.execute("PRAGMA table_info(grid_activity)")
+        columns = [column[1] for column in cursor.fetchall()]
+        if 'direction' not in columns:
+            logging.info("Adding direction column to grid_activity table.")
+            cursor.execute("ALTER TABLE grid_activity ADD COLUMN direction TEXT DEFAULT 'Short'") # Defaulting to Short as a placeholder
             
         conn.commit()
     logging.info(f"Database {DB_NAME} initialized.")
