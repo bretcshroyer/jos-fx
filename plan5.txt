@@ -1,0 +1,30 @@
+Bug: Replacement orders aren't being placed at strike prices matching original grid, but rather at current market prices.
+
+now we need a web page to control it all
+- start and stop the monitor
+- list the grid orders with # of trades and profit by rung
+- list the grid activity
+- allow change in rung unit size for pending rungs
+- allow change in unit size for live orders at next reload
+
+-Keep track of how many times each rung has been hit
+-change unit size for waiting rungs
+-change unit size for live rungs
+    - keeping in mind that for any instrument, each rung must have a unique order unit size
+-make note of account value, realized, unrealized, margin, timestamp, net positions
+-graph all values
+    Net asset value
+    Balance
+    Unrealized PnL
+    Realied PnL
+    Margin used
+    Margin available
+    Net positions by pair
+    Net exposure by currency
+
+
+
+
+
+
+

@@ -2,3 +2,7 @@
 __pycache__/
 backtest_results.csv
 grid_backtest_results.csv
+.vscode/
+metrics_out.log
+monitor_out.log
+

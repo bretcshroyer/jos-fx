@@ -176,9 +176,9 @@ def reload_grid():
                 logging.error(f"Failed to replace order: {e}")
 
 if __name__ == "__main__":
-    #grid_db_manager.init_db()
+    grid_db_manager.init_db()
     # To run the reload cycle:
-    #get_initial_activity()  # Run once to seed "prior"
-    get_live_activity()     # Run to find new TPs
-    reload_grid()           # Run to replace orders
+    get_initial_activity()  # Run once to seed "prior"
+    #get_live_activity()     # Run to find new TPs
+    #reload_grid()           # Run to replace orders
     #pass

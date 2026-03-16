@@ -114,9 +114,9 @@ def setup_grid(instrument, direction, tp_pips, max_spread_pips, grid_min, grid_m
         
         order_type = ""
         if is_long:
-            order_type = "MARKET_IF_TOUCHED" if price < mid else "LIMIT"
-        else:
             order_type = "MARKET_IF_TOUCHED" if price > mid else "LIMIT"
+        else:
+            order_type = "MARKET_IF_TOUCHED" if price < mid else "LIMIT"
         order_data = {
             "order": {
                 "type": order_type,

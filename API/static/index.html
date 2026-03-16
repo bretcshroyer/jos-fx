@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FXTrade Grid Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+</head>
+
+<body class="dark-mode">
+    <div class="container">
+        <header>
+            <div class="logo-section">
+                <h1>FXTrade <span>Grid</span></h1>
+                <div id="monitor-badge" class="badge">Checking...</div>
+            </div>
+            <div class="controls">
+                <button id="toggle-monitor" class="btn btn-primary">Toggle Monitor</button>
+            </div>
+        </header>
+
+        <main>
+            <section class="metrics-grid">
+                <div class="card metric-card">
+                    <h3>NAV</h3>
+                    <p id="nav-value">$0.00</p>
+                </div>
+                <div class="card metric-card">
+                    <h3>Unrealized PnL</h3>
+                    <p id="unrealized-value">$0.00</p>
+                </div>
+                <div class="card metric-card">
+                    <h3>Margin Available</h3>
+                    <p id="margin-value">$0.00</p>
+                </div>
+            </section>
+
+            <section class="charts-section">
+                <div class="card chart-card">
+                    <div class="chart-header">
+                        <h3 id="chart-title">Account Value (NAV)</h3>
+                        <select id="metric-selector" class="metric-select">
+                            <option value="nav">NAV</option>
+                            <option value="balance">Balance</option>
+                            <option value="unrealized_pnl">Unrealized PnL</option>
+                            <option value="realized_pnl">Realized PnL</option>
+                            <option value="margin_used">Margin Used</option>
+                            <option value="margin_available">Margin Available</option>
+                        </select>
+                    </div>
+                    <div id="nav-chart"></div>
+                </div>
+            </section>
+
+            <section class="grid-section">
+                <div class="card table-card">
+                    <div class="card-header">
+                        <h3>Grid Orders</h3>
+                    </div>
+                    <div class="table-container">
+                        <table id="orders-table">
+                            <thead>
+                                <tr>
+                                    <th>Instrument</th>
+                                    <th>Price</th>
+                                    <th>Units</th>
+                                    <th>ID</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Orders will be injected here -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <section class="activity-section">
+                <div class="card table-card">
+                    <div class="card-header">
+                        <h3>Recent Activity</h3>
+                    </div>
+                    <div class="table-container">
+                        <table id="activity-table">
+                            <thead>
+                                <tr>
+                                    <th>Time</th>
+                                    <th>Type</th>
+                                    <th>Direction</th>
+                                    <th>Price</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Activity will be injected here -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- UI Modal for updates -->
+    <div id="update-modal" class="modal">
+        <div class="modal-content card">
+            <h2>Update Rung Size</h2>
+            <div class="form-group">
+                <label>New Unit Size</label>
+                <input type="number" id="new-unit-size">
+            </div>
+            <div class="modal-actions">
+                <button id="cancel-update" class="btn">Cancel</button>
+                <button id="confirm-update" class="btn btn-primary">Update</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

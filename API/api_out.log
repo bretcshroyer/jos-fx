@@ -1,0 +1,1843 @@
+INFO:     Started server process [118258]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:42180 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42180 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42180 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42180 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:00:23,331 - INFO - setting up API-client for environment practice
+2026-03-16 10:00:23,331 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:00:23,332 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:42180 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:00:26,600 - INFO - setting up API-client for environment practice
+2026-03-16 10:00:26,600 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:00:26,600 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:42204 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42194 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42186 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42180 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42224 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:00:31,438 - INFO - setting up API-client for environment practice
+2026-03-16 10:00:31,439 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:00:31,440 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:42194 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42186 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42180 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42224 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42204 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:00:37,731 - INFO - setting up API-client for environment practice
+2026-03-16 10:00:37,732 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:00:37,733 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:42186 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42180 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42224 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42204 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42194 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:00:41,064 - INFO - setting up API-client for environment practice
+2026-03-16 10:00:41,064 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:00:41,065 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:42180 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42224 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42194 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42204 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42186 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42212 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42212 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42212 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42212 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:00:46,597 - INFO - setting up API-client for environment practice
+2026-03-16 10:00:46,597 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:00:46,597 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:42212 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:00:51,264 - INFO - setting up API-client for environment practice
+2026-03-16 10:00:51,265 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+INFO:     127.0.0.1:41778 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:00:51,266 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41772 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41764 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42212 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41782 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:00:55,876 - INFO - setting up API-client for environment practice
+2026-03-16 10:00:55,877 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:00:55,877 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41772 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41764 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42212 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41782 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41778 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:01:00,693 - INFO - setting up API-client for environment practice
+2026-03-16 10:01:00,693 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:01:00,694 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41764 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42212 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41782 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41778 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41772 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:01:05,529 - INFO - setting up API-client for environment practice
+2026-03-16 10:01:05,530 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:01:05,530 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:42212 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41782 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41778 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41772 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41764 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:01:11,614 - INFO - setting up API-client for environment practice
+2026-03-16 10:01:11,614 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:01:11,615 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41782 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41778 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41772 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41764 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42212 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:01:16,380 - INFO - setting up API-client for environment practice
+2026-03-16 10:01:16,381 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:01:16,381 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41778 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41772 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41764 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42212 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41782 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:01:20,980 - INFO - setting up API-client for environment practice
+2026-03-16 10:01:20,981 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:01:20,981 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41764 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41772 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42212 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41782 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41778 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:01:25,795 - INFO - setting up API-client for environment practice
+2026-03-16 10:01:25,795 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:01:25,795 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41772 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42212 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41782 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41778 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41764 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:01:30,618 - INFO - setting up API-client for environment practice
+2026-03-16 10:01:30,618 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:01:30,618 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:42212 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41782 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41778 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41764 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41772 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:01:35,454 - INFO - setting up API-client for environment practice
+2026-03-16 10:01:35,454 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:01:35,455 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41782 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41778 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41764 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41772 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42212 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:01:41,707 - INFO - setting up API-client for environment practice
+2026-03-16 10:01:41,707 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:01:41,708 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41778 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41764 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41772 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42212 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41782 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:01:46,644 - INFO - setting up API-client for environment practice
+2026-03-16 10:01:46,645 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:01:46,645 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41764 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41772 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42212 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41782 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41778 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:01:51,423 - INFO - setting up API-client for environment practice
+2026-03-16 10:01:51,424 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:01:51,424 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41772 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42212 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41782 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41778 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41764 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:01:56,142 - INFO - setting up API-client for environment practice
+2026-03-16 10:01:56,142 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:01:56,143 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:42212 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41782 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41778 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41764 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41772 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:02:00,861 - INFO - setting up API-client for environment practice
+2026-03-16 10:02:00,862 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+INFO:     127.0.0.1:41782 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:02:00,863 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41778 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41764 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41772 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42212 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:02:05,639 - INFO - setting up API-client for environment practice
+INFO:     127.0.0.1:41778 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:02:05,642 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:02:05,642 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41764 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41772 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42212 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41782 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:02:10,460 - INFO - setting up API-client for environment practice
+INFO:     127.0.0.1:41764 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:02:10,461 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:02:10,462 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41772 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42212 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41782 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41778 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:02:16,657 - INFO - setting up API-client for environment practice
+2026-03-16 10:02:16,658 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:02:16,658 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41772 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42212 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41782 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41778 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41764 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:02:21,546 - INFO - setting up API-client for environment practice
+2026-03-16 10:02:21,546 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:02:21,547 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:42212 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41782 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41778 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41764 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41772 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:02:26,148 - INFO - setting up API-client for environment practice
+2026-03-16 10:02:26,149 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:02:26,149 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41782 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41778 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41764 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41772 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42212 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:02:30,908 - INFO - setting up API-client for environment practice
+2026-03-16 10:02:30,908 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:02:30,908 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41778 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41764 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41772 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42212 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41782 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:02:38,121 - INFO - setting up API-client for environment practice
+2026-03-16 10:02:38,122 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:02:38,124 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:48736 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48720 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48704 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48696 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48746 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:02:39,229 - INFO - setting up API-client for environment practice
+2026-03-16 10:02:39,229 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:02:39,230 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:48720 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48704 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48696 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48746 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48736 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:02:44,027 - INFO - setting up API-client for environment practice
+2026-03-16 10:02:44,027 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:02:44,027 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:48704 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48696 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48736 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48746 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48720 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:02:50,282 - INFO - setting up API-client for environment practice
+2026-03-16 10:02:50,283 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:02:50,283 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:48696 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48736 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48746 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48720 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48704 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48756 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48756 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48756 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48756 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:02:55,568 - INFO - setting up API-client for environment practice
+2026-03-16 10:02:55,569 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:02:55,569 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:48756 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40936 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40930 - "GET /account/metrics HTTP/1.1" 200 OK
+2026-03-16 10:03:00,287 - INFO - setting up API-client for environment practice
+2026-03-16 10:03:00,287 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:03:00,288 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40916 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48756 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40944 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:03:05,030 - INFO - setting up API-client for environment practice
+2026-03-16 10:03:05,031 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:03:05,032 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40930 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40916 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48756 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40944 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40936 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:03:09,745 - INFO - setting up API-client for environment practice
+2026-03-16 10:03:09,745 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:03:09,746 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40916 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48756 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40944 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40936 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40930 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:03:14,562 - INFO - setting up API-client for environment practice
+2026-03-16 10:03:14,563 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:03:14,563 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:48756 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40944 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40936 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40930 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40916 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:03:19,389 - INFO - setting up API-client for environment practice
+2026-03-16 10:03:19,389 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:03:19,390 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40944 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40936 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40930 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40916 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48756 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:03:25,665 - INFO - setting up API-client for environment practice
+2026-03-16 10:03:25,666 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:03:25,667 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40936 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40930 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40916 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48756 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40944 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:03:30,422 - INFO - setting up API-client for environment practice
+2026-03-16 10:03:30,422 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:03:30,422 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40930 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40916 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48756 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40944 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40936 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:03:35,117 - INFO - setting up API-client for environment practice
+2026-03-16 10:03:35,118 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:03:35,118 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:48756 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40916 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40944 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40936 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40930 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:03:39,940 - INFO - setting up API-client for environment practice
+2026-03-16 10:03:39,941 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+INFO:     127.0.0.1:40916 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:03:39,965 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40944 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40930 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40936 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48756 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:03:44,767 - INFO - setting up API-client for environment practice
+2026-03-16 10:03:44,768 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:03:44,768 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40944 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40930 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40936 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48756 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40916 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:03:49,599 - INFO - setting up API-client for environment practice
+2026-03-16 10:03:49,599 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:03:49,600 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40930 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40936 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48756 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40916 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40944 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:03:55,659 - INFO - setting up API-client for environment practice
+2026-03-16 10:03:55,659 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:03:55,659 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40936 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48756 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40944 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40916 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40930 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:04:00,528 - INFO - setting up API-client for environment practice
+2026-03-16 10:04:00,530 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:04:00,530 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:48756 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40944 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40916 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40930 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40936 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44618 - "GET /grid/status HTTP/1.1" 200 OK
+2026-03-16 10:04:35,909 - INFO - setting up API-client for environment practice
+2026-03-16 10:04:35,909 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:04:35,910 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:44650 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44636 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44626 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44662 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44662 - "GET /grid/status HTTP/1.1" 200 OK
+2026-03-16 10:04:37,121 - INFO - setting up API-client for environment practice
+2026-03-16 10:04:37,121 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:04:37,122 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:44636 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44650 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44626 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44618 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:04:41,759 - INFO - setting up API-client for environment practice
+2026-03-16 10:04:41,760 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:04:41,761 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:44662 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44636 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44626 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44618 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44650 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:04:46,490 - INFO - setting up API-client for environment practice
+2026-03-16 10:04:46,491 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:04:46,492 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:44636 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44626 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44650 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44618 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44662 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:04:51,245 - INFO - setting up API-client for environment practice
+2026-03-16 10:04:51,246 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:04:51,246 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:44626 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44650 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44618 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44662 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44636 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:04:56,052 - INFO - setting up API-client for environment practice
+2026-03-16 10:04:56,053 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:04:56,053 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:44650 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44618 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44662 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44636 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44626 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:05:02,226 - INFO - setting up API-client for environment practice
+2026-03-16 10:05:02,227 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:05:02,228 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:44618 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44662 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44636 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44626 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44650 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:05:07,115 - INFO - setting up API-client for environment practice
+2026-03-16 10:05:07,115 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:05:07,116 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:44662 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44636 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44626 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44650 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44618 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44674 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44674 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44674 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44674 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:05:12,355 - INFO - setting up API-client for environment practice
+2026-03-16 10:05:12,355 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:05:12,355 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:44674 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51558 - "GET /account/metrics HTTP/1.1" 200 OK
+2026-03-16 10:05:17,080 - INFO - setting up API-client for environment practice
+2026-03-16 10:05:17,080 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:05:17,081 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:51568 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51544 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44674 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51578 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:05:21,821 - INFO - setting up API-client for environment practice
+2026-03-16 10:05:21,821 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:05:21,821 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:51568 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51544 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44674 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51578 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51558 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:05:26,607 - INFO - setting up API-client for environment practice
+2026-03-16 10:05:26,608 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:05:26,609 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:51544 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44674 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51578 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51558 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51568 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:05:31,438 - INFO - setting up API-client for environment practice
+2026-03-16 10:05:31,438 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:05:31,439 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:44674 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51578 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51558 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51568 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51544 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:05:37,677 - INFO - setting up API-client for environment practice
+2026-03-16 10:05:37,678 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:05:37,678 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:51578 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51558 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51544 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51568 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44674 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:05:42,465 - INFO - setting up API-client for environment practice
+2026-03-16 10:05:42,466 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+INFO:     127.0.0.1:51558 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:05:42,468 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:51544 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51568 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44674 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51578 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:05:47,145 - INFO - setting up API-client for environment practice
+2026-03-16 10:05:47,145 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:05:47,146 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:51544 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51568 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44674 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51578 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51558 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:05:51,949 - INFO - setting up API-client for environment practice
+2026-03-16 10:05:51,950 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:05:51,950 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:44674 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51568 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51578 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51558 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51544 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:05:56,764 - INFO - setting up API-client for environment practice
+2026-03-16 10:05:56,765 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:05:56,766 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:51568 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51578 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51558 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51544 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44674 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:06:01,613 - INFO - setting up API-client for environment practice
+2026-03-16 10:06:01,614 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:06:01,615 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:51578 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51558 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51544 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44674 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51568 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51558 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:06:06,437 - INFO - setting up API-client for environment practice
+2026-03-16 10:06:06,437 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:06:06,438 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:51544 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44674 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51568 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51578 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55730 - "GET /grid/status HTTP/1.1" 200 OK
+2026-03-16 10:06:47,998 - INFO - setting up API-client for environment practice
+2026-03-16 10:06:47,998 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:06:47,999 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:55754 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55746 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55740 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55768 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:07:25,808 - INFO - setting up API-client for environment practice
+2026-03-16 10:07:25,808 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:07:25,808 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:55778 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:07:26,807 - INFO - setting up API-client for environment practice
+2026-03-16 10:07:26,808 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+INFO:     127.0.0.1:60916 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:07:26,809 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:60902 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60890 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60916 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60902 - "GET /account/metrics HTTP/1.1" 200 OK
+2026-03-16 10:07:27,170 - INFO - setting up API-client for environment practice
+2026-03-16 10:07:27,170 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:07:27,171 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:60890 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60916 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:07:31,927 - INFO - setting up API-client for environment practice
+2026-03-16 10:07:31,928 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:07:31,930 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:60890 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60902 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60916 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60928 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:07:36,742 - INFO - setting up API-client for environment practice
+2026-03-16 10:07:36,743 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:07:36,743 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:60902 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60916 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60928 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60890 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:07:41,558 - INFO - setting up API-client for environment practice
+2026-03-16 10:07:41,559 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:07:41,559 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:55778 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60916 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60928 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60890 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60902 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:07:46,369 - INFO - setting up API-client for environment practice
+2026-03-16 10:07:46,370 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:07:46,370 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:60916 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60928 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60890 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60902 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:07:52,407 - INFO - setting up API-client for environment practice
+2026-03-16 10:07:52,408 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:07:52,408 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:60928 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60890 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60902 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60916 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60916 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60916 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:07:57,460 - INFO - setting up API-client for environment practice
+2026-03-16 10:07:57,460 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:07:57,460 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:60916 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:08:02,222 - INFO - setting up API-client for environment practice
+INFO:     127.0.0.1:50996 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51012 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:08:02,235 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:08:02,235 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:55778 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60916 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51026 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:08:07,015 - INFO - setting up API-client for environment practice
+2026-03-16 10:08:07,015 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:08:07,016 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:51012 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60916 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51026 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50996 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:08:11,851 - INFO - setting up API-client for environment practice
+2026-03-16 10:08:11,852 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:08:11,852 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:55778 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60916 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51026 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50996 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51012 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:08:16,672 - INFO - setting up API-client for environment practice
+2026-03-16 10:08:16,673 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:08:16,673 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:60916 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51026 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50996 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51012 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:08:21,473 - INFO - setting up API-client for environment practice
+2026-03-16 10:08:21,475 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:08:21,475 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:51026 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50996 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51012 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60916 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:08:27,528 - INFO - setting up API-client for environment practice
+2026-03-16 10:08:27,528 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:08:27,528 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:50996 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51012 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60916 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51026 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:08:32,355 - INFO - setting up API-client for environment practice
+2026-03-16 10:08:32,357 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:08:32,357 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:51012 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60916 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51026 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50996 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:08:37,184 - INFO - setting up API-client for environment practice
+2026-03-16 10:08:37,184 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:08:37,185 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:55778 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60916 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51026 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50996 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51012 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:08:41,967 - INFO - setting up API-client for environment practice
+2026-03-16 10:08:41,968 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:08:41,969 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:60916 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51026 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50996 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51012 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:08:46,801 - INFO - setting up API-client for environment practice
+2026-03-16 10:08:46,801 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:08:46,801 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:51026 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50996 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51012 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60916 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:08:51,587 - INFO - setting up API-client for environment practice
+2026-03-16 10:08:51,588 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:08:51,588 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:50996 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60916 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51012 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51026 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:08:57,662 - INFO - setting up API-client for environment practice
+2026-03-16 10:08:57,662 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+INFO:     127.0.0.1:55778 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:08:57,664 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:60916 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51012 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51026 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50996 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:09:02,489 - INFO - setting up API-client for environment practice
+2026-03-16 10:09:02,490 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+INFO:     127.0.0.1:60916 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:09:02,491 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:51012 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51026 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50996 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:09:06,645 - INFO - setting up API-client for environment practice
+2026-03-16 10:09:06,646 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:09:06,646 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:51012 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51026 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50996 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60916 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:09:11,406 - INFO - setting up API-client for environment practice
+2026-03-16 10:09:11,408 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:09:11,408 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:51026 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50996 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60916 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51012 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:09:16,202 - INFO - setting up API-client for environment practice
+2026-03-16 10:09:16,203 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:09:16,203 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:50996 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60916 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51012 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51026 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40128 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40138 - "GET /grid/activity HTTP/1.1" 200 OK
+2026-03-16 10:09:22,066 - INFO - setting up API-client for environment practice
+2026-03-16 10:09:22,067 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:09:22,067 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40150 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40162 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40172 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:09:26,538 - INFO - setting up API-client for environment practice
+2026-03-16 10:09:26,538 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:09:26,538 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40138 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40150 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40162 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40172 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40128 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:09:32,620 - INFO - setting up API-client for environment practice
+2026-03-16 10:09:32,621 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:09:32,621 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40150 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40162 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40172 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40128 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40138 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:09:37,412 - INFO - setting up API-client for environment practice
+2026-03-16 10:09:37,413 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:09:37,413 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40162 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40172 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40128 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40138 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40150 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:09:42,255 - INFO - setting up API-client for environment practice
+2026-03-16 10:09:42,256 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:09:42,256 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40172 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40128 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40138 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40150 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40162 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:09:47,054 - INFO - setting up API-client for environment practice
+2026-03-16 10:09:47,054 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:09:47,055 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40128 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40138 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40150 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40162 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40172 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:09:51,853 - INFO - setting up API-client for environment practice
+2026-03-16 10:09:51,853 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:09:51,854 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40138 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40150 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40162 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40172 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40128 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:09:56,661 - INFO - setting up API-client for environment practice
+2026-03-16 10:09:56,661 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:09:56,662 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40150 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40162 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40172 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40128 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40138 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:10:01,478 - INFO - setting up API-client for environment practice
+2026-03-16 10:10:01,478 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:10:01,479 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40162 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40172 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40128 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40138 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40150 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:10:07,561 - INFO - setting up API-client for environment practice
+2026-03-16 10:10:07,563 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:10:07,564 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40172 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40128 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40138 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40150 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40162 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:10:10,743 - INFO - setting up API-client for environment practice
+2026-03-16 10:10:10,744 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:10:10,744 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40128 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40138 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40150 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40162 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40172 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:10:15,515 - INFO - setting up API-client for environment practice
+2026-03-16 10:10:15,515 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:10:15,516 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40138 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40150 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40162 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40172 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40128 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:10:20,340 - INFO - setting up API-client for environment practice
+2026-03-16 10:10:20,341 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:10:20,341 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40150 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40162 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40172 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40128 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40138 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40162 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:10:25,160 - INFO - setting up API-client for environment practice
+2026-03-16 10:10:25,160 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:10:25,162 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40172 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40128 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40138 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40150 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:10:29,953 - INFO - setting up API-client for environment practice
+2026-03-16 10:10:29,954 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:10:29,954 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40172 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40128 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40138 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40150 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40162 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:10:34,752 - INFO - setting up API-client for environment practice
+2026-03-16 10:10:34,753 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:10:34,753 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40128 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40138 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40150 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40162 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40172 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:10:40,848 - INFO - setting up API-client for environment practice
+2026-03-16 10:10:40,849 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:10:40,850 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40138 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40150 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40162 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40172 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40128 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:10:45,656 - INFO - setting up API-client for environment practice
+2026-03-16 10:10:45,657 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:10:45,658 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40150 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40162 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40172 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40128 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40138 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:10:50,467 - INFO - setting up API-client for environment practice
+2026-03-16 10:10:50,467 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:10:50,468 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40162 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40172 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40128 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40138 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40150 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:10:55,299 - INFO - setting up API-client for environment practice
+2026-03-16 10:10:55,301 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:10:55,301 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40128 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40172 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40150 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40138 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40162 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:11:00,092 - INFO - setting up API-client for environment practice
+2026-03-16 10:11:00,093 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:11:00,093 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40172 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40150 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40138 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40162 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40128 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:11:04,912 - INFO - setting up API-client for environment practice
+2026-03-16 10:11:04,912 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:11:04,913 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40150 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40138 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40162 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40128 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40172 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:11:10,953 - INFO - setting up API-client for environment practice
+2026-03-16 10:11:10,953 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:11:10,953 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:40138 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40162 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40128 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40172 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40150 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:11:16,792 - INFO - setting up API-client for environment practice
+2026-03-16 10:11:16,792 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:11:16,793 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58756 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58744 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58738 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58722 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58768 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:11:21,299 - INFO - setting up API-client for environment practice
+2026-03-16 10:11:21,300 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:11:21,301 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58744 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58738 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58722 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58768 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:11:26,111 - INFO - setting up API-client for environment practice
+2026-03-16 10:11:26,112 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:11:26,112 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58738 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58722 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58768 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58744 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:11:30,904 - INFO - setting up API-client for environment practice
+2026-03-16 10:11:30,905 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:11:30,905 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58722 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58768 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58744 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58738 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:11:35,708 - INFO - setting up API-client for environment practice
+2026-03-16 10:11:35,708 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:11:35,709 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58768 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58744 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58738 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58722 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:11:40,511 - INFO - setting up API-client for environment practice
+2026-03-16 10:11:40,512 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:11:40,513 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58756 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58744 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58738 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58722 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58768 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:11:46,607 - INFO - setting up API-client for environment practice
+2026-03-16 10:11:46,608 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:11:46,608 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58744 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58738 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58722 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58768 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:11:51,431 - INFO - setting up API-client for environment practice
+2026-03-16 10:11:51,432 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:11:51,432 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58738 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58722 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58768 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58744 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:11:56,252 - INFO - setting up API-client for environment practice
+2026-03-16 10:11:56,253 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:11:56,253 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58722 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58768 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58744 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58738 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:12:01,037 - INFO - setting up API-client for environment practice
+2026-03-16 10:12:01,037 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:12:01,037 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58768 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58744 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58738 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58722 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:12:05,872 - INFO - setting up API-client for environment practice
+2026-03-16 10:12:05,873 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:12:05,874 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58744 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58738 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58722 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58768 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:12:10,666 - INFO - setting up API-client for environment practice
+2026-03-16 10:12:10,667 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:12:10,667 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58744 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58738 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58722 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58768 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:12:15,809 - INFO - setting up API-client for environment practice
+2026-03-16 10:12:15,809 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:12:15,810 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58756 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:12:19,159 - INFO - setting up API-client for environment practice
+INFO:     127.0.0.1:52056 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:12:19,162 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:12:19,163 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:52050 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:12:23,942 - INFO - setting up API-client for environment practice
+2026-03-16 10:12:23,942 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:12:23,943 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:52050 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:12:28,787 - INFO - setting up API-client for environment practice
+2026-03-16 10:12:28,788 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:12:28,789 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58784 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:12:33,592 - INFO - setting up API-client for environment practice
+2026-03-16 10:12:33,593 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:12:33,593 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58756 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:12:38,386 - INFO - setting up API-client for environment practice
+2026-03-16 10:12:38,387 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:12:38,387 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:52070 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:12:43,206 - INFO - setting up API-client for environment practice
+2026-03-16 10:12:43,207 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:12:43,207 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:52056 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:12:48,029 - INFO - setting up API-client for environment practice
+2026-03-16 10:12:48,030 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:12:48,030 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:52050 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:12:54,089 - INFO - setting up API-client for environment practice
+2026-03-16 10:12:54,090 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:12:54,090 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58784 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:12:58,913 - INFO - setting up API-client for environment practice
+2026-03-16 10:12:58,914 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:12:58,915 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58756 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:13:03,725 - INFO - setting up API-client for environment practice
+2026-03-16 10:13:03,725 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:13:03,726 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:52056 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:13:08,485 - INFO - setting up API-client for environment practice
+2026-03-16 10:13:08,486 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:13:08,487 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:52070 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:13:13,292 - INFO - setting up API-client for environment practice
+2026-03-16 10:13:13,293 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:13:13,293 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:52050 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:13:18,105 - INFO - setting up API-client for environment practice
+2026-03-16 10:13:18,106 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:13:18,107 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58784 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:13:22,910 - INFO - setting up API-client for environment practice
+2026-03-16 10:13:22,910 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+INFO:     127.0.0.1:58756 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:13:22,911 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:52056 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:13:29,056 - INFO - setting up API-client for environment practice
+2026-03-16 10:13:29,057 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:13:29,057 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:52056 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:13:33,884 - INFO - setting up API-client for environment practice
+2026-03-16 10:13:33,885 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:13:33,885 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:52050 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:13:38,640 - INFO - setting up API-client for environment practice
+2026-03-16 10:13:38,641 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:13:38,641 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:52070 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:13:43,413 - INFO - setting up API-client for environment practice
+2026-03-16 10:13:43,414 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:13:43,415 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58756 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:13:48,188 - INFO - setting up API-client for environment practice
+2026-03-16 10:13:48,190 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:13:48,190 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58784 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:13:53,000 - INFO - setting up API-client for environment practice
+2026-03-16 10:13:53,001 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:13:53,001 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:52056 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:13:59,166 - INFO - setting up API-client for environment practice
+2026-03-16 10:13:59,167 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:13:59,168 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:52050 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:14:04,002 - INFO - setting up API-client for environment practice
+2026-03-16 10:14:04,003 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:14:04,003 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:52070 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:14:08,796 - INFO - setting up API-client for environment practice
+2026-03-16 10:14:08,799 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:14:08,800 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58756 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:14:13,608 - INFO - setting up API-client for environment practice
+2026-03-16 10:14:13,608 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:14:13,609 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58784 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:14:18,429 - INFO - setting up API-client for environment practice
+2026-03-16 10:14:18,430 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:14:18,430 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:52056 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:14:23,272 - INFO - setting up API-client for environment practice
+INFO:     127.0.0.1:52050 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:14:23,288 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:14:23,288 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:52070 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:14:28,091 - INFO - setting up API-client for environment practice
+2026-03-16 10:14:28,092 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:14:28,092 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:52070 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:14:34,129 - INFO - setting up API-client for environment practice
+2026-03-16 10:14:34,129 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:14:34,130 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58784 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:14:38,942 - INFO - setting up API-client for environment practice
+2026-03-16 10:14:38,943 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:14:38,943 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58756 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:14:43,757 - INFO - setting up API-client for environment practice
+2026-03-16 10:14:43,757 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:14:43,757 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:52056 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:14:48,584 - INFO - setting up API-client for environment practice
+2026-03-16 10:14:48,584 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:14:48,585 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:52050 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:14:53,401 - INFO - setting up API-client for environment practice
+2026-03-16 10:14:53,402 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:14:53,403 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:52070 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:14:58,228 - INFO - setting up API-client for environment practice
+2026-03-16 10:14:58,229 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:14:58,229 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58784 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:15:03,051 - INFO - setting up API-client for environment practice
+2026-03-16 10:15:03,052 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:15:03,053 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:58756 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52056 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52070 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:15:09,831 - INFO - setting up API-client for environment practice
+2026-03-16 10:15:09,832 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:15:09,833 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:44108 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44096 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44084 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44068 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44124 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:15:14,345 - INFO - setting up API-client for environment practice
+2026-03-16 10:15:14,345 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:15:14,346 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:44084 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44096 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44068 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44124 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44108 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:15:19,173 - INFO - setting up API-client for environment practice
+2026-03-16 10:15:19,174 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+INFO:     127.0.0.1:44096 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:15:19,175 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:44068 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44124 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44108 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44084 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:15:23,969 - INFO - setting up API-client for environment practice
+2026-03-16 10:15:23,970 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:15:23,970 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:44068 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44124 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44108 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44084 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44096 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:15:28,756 - INFO - setting up API-client for environment practice
+2026-03-16 10:15:28,756 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:15:28,756 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:44124 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44108 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44084 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44096 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44068 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:15:33,570 - INFO - setting up API-client for environment practice
+2026-03-16 10:15:33,571 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:15:33,571 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:44108 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44084 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44096 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44068 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44124 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:15:39,699 - INFO - setting up API-client for environment practice
+2026-03-16 10:15:39,700 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:15:39,702 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:44084 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44096 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44068 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44124 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44108 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:15:44,485 - INFO - setting up API-client for environment practice
+2026-03-16 10:15:44,485 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:15:44,485 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:44096 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44068 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44124 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44108 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44084 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:15:49,308 - INFO - setting up API-client for environment practice
+2026-03-16 10:15:49,309 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:15:49,310 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:44068 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44124 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44108 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44084 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44096 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:15:54,121 - INFO - setting up API-client for environment practice
+2026-03-16 10:15:54,122 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:15:54,122 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:44124 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44108 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44084 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44096 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44068 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:15:58,939 - INFO - setting up API-client for environment practice
+2026-03-16 10:15:58,940 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:15:58,941 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:44108 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44084 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44096 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44068 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44124 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:16:03,729 - INFO - setting up API-client for environment practice
+2026-03-16 10:16:03,729 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:16:03,730 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:44096 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44084 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44068 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44124 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44108 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:16:18,904 - INFO - setting up API-client for environment practice
+2026-03-16 10:16:18,904 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:16:18,904 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41328 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41324 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41310 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41304 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41328 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41324 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41310 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41304 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41330 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:16:19,080 - INFO - setting up API-client for environment practice
+2026-03-16 10:16:19,081 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:16:19,081 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41304 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41304 - "GET /grid/status HTTP/1.1" 200 OK
+2026-03-16 10:16:20,333 - INFO - setting up API-client for environment practice
+2026-03-16 10:16:20,334 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:16:20,334 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41324 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41310 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41330 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41328 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:16:25,006 - INFO - setting up API-client for environment practice
+2026-03-16 10:16:25,006 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:16:25,006 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41324 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41310 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41330 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41328 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41304 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41304 - "GET /grid/status HTTP/1.1" 200 OK
+2026-03-16 10:16:28,401 - INFO - setting up API-client for environment practice
+2026-03-16 10:16:28,402 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:16:28,402 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41310 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41330 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41328 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41324 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41324 - "GET /grid/status HTTP/1.1" 200 OK
+2026-03-16 10:16:29,534 - INFO - setting up API-client for environment practice
+2026-03-16 10:16:29,535 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:16:29,535 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41310 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41330 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41328 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41304 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:16:34,285 - INFO - setting up API-client for environment practice
+2026-03-16 10:16:34,285 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:16:34,285 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41310 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41330 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41328 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41304 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41324 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:16:39,108 - INFO - setting up API-client for environment practice
+2026-03-16 10:16:39,109 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:16:39,109 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41330 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41328 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41304 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41324 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41310 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:16:43,919 - INFO - setting up API-client for environment practice
+2026-03-16 10:16:43,919 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:16:43,920 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41328 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41304 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41324 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41310 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41330 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41332 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41332 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41332 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41332 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:16:50,599 - INFO - setting up API-client for environment practice
+2026-03-16 10:16:50,599 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:16:50,599 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41332 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41832 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:16:55,336 - INFO - setting up API-client for environment practice
+2026-03-16 10:16:55,337 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:16:55,337 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41822 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41806 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41332 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41836 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41822 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:17:00,163 - INFO - setting up API-client for environment practice
+2026-03-16 10:17:00,164 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:17:00,165 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41806 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41332 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41836 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41832 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:17:04,935 - INFO - setting up API-client for environment practice
+2026-03-16 10:17:04,936 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:17:04,937 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41806 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41332 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41836 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41832 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41822 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:17:09,767 - INFO - setting up API-client for environment practice
+2026-03-16 10:17:09,767 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:17:09,768 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41332 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41836 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41832 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41822 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41806 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:17:14,557 - INFO - setting up API-client for environment practice
+2026-03-16 10:17:14,557 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:17:14,558 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41836 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41832 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41822 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41806 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41332 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:17:20,651 - INFO - setting up API-client for environment practice
+2026-03-16 10:17:20,651 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:17:20,652 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41832 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41822 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41806 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41332 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41836 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:17:25,474 - INFO - setting up API-client for environment practice
+2026-03-16 10:17:25,475 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:17:25,475 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41806 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41822 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41332 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41836 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41832 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:17:30,285 - INFO - setting up API-client for environment practice
+INFO:     127.0.0.1:41822 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:17:30,288 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:17:30,288 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41332 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41836 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41832 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41806 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:17:35,112 - INFO - setting up API-client for environment practice
+2026-03-16 10:17:35,113 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:17:35,114 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41332 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41836 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41832 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41806 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41822 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:17:39,891 - INFO - setting up API-client for environment practice
+2026-03-16 10:17:39,891 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:17:39,892 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:41836 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41832 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41806 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41822 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41332 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:17:46,923 - INFO - setting up API-client for environment practice
+2026-03-16 10:17:46,924 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:17:46,924 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:38316 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38312 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38310 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38296 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38328 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38336 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38336 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38336 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38336 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:17:59,856 - INFO - setting up API-client for environment practice
+2026-03-16 10:17:59,856 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:17:59,856 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:38336 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38336 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60936 - "GET /grid/activity HTTP/1.1" 200 OK
+2026-03-16 10:18:04,575 - INFO - setting up API-client for environment practice
+2026-03-16 10:18:04,575 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:18:04,576 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:60946 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60940 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60954 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38336 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:18:09,307 - INFO - setting up API-client for environment practice
+2026-03-16 10:18:09,308 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:18:09,309 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:60946 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60940 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60954 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60936 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:18:14,107 - INFO - setting up API-client for environment practice
+2026-03-16 10:18:14,108 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:18:14,109 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:60946 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60940 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60954 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60936 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38336 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:18:18,920 - INFO - setting up API-client for environment practice
+2026-03-16 10:18:18,920 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:18:18,921 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:60940 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60954 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60936 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38336 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60946 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:18:23,721 - INFO - setting up API-client for environment practice
+2026-03-16 10:18:23,722 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+INFO:     127.0.0.1:60954 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:18:23,724 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:60936 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38336 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60946 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60940 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:18:29,827 - INFO - setting up API-client for environment practice
+2026-03-16 10:18:29,827 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:18:29,827 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:60936 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38336 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60946 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60940 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60954 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:18:34,688 - INFO - setting up API-client for environment practice
+2026-03-16 10:18:34,689 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:18:34,689 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:38336 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60946 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60940 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60954 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60936 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:18:39,473 - INFO - setting up API-client for environment practice
+2026-03-16 10:18:39,474 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:18:39,475 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:60946 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60940 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60954 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60936 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38336 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:18:44,246 - INFO - setting up API-client for environment practice
+2026-03-16 10:18:44,247 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:18:44,247 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:60940 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60954 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60936 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38336 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60946 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:18:49,034 - INFO - setting up API-client for environment practice
+2026-03-16 10:18:49,034 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:18:49,035 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:60954 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60936 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38336 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60946 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60940 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:18:53,834 - INFO - setting up API-client for environment practice
+2026-03-16 10:18:53,834 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+INFO:     127.0.0.1:60936 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:18:53,836 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:38336 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60946 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60940 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60954 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:18:58,645 - INFO - setting up API-client for environment practice
+2026-03-16 10:18:58,646 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:18:58,646 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:38336 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60946 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60940 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60954 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60936 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:19:04,831 - INFO - setting up API-client for environment practice
+2026-03-16 10:19:04,831 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:19:04,832 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:60946 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60940 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60954 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60936 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38336 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:19:09,684 - INFO - setting up API-client for environment practice
+2026-03-16 10:19:09,684 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:19:09,684 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:60940 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60954 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60936 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38336 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60946 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:19:14,391 - INFO - setting up API-client for environment practice
+2026-03-16 10:19:14,392 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:19:14,392 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:60954 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60936 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38336 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60946 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60940 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:19:19,170 - INFO - setting up API-client for environment practice
+2026-03-16 10:19:19,174 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:19:19,174 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:60936 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38336 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60946 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60940 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60954 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46558 - "GET /account/metrics HTTP/1.1" 200 OK
+2026-03-16 10:19:24,998 - INFO - setting up API-client for environment practice
+2026-03-16 10:19:24,999 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+INFO:     127.0.0.1:46548 - "GET /grid/activity HTTP/1.1" 200 OK
+2026-03-16 10:19:25,000 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:46574 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46546 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46576 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46548 - "GET /monitor/status HTTP/1.1" 200 OK
+2026-03-16 10:19:29,529 - INFO - setting up API-client for environment practice
+2026-03-16 10:19:29,530 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:19:29,531 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:46574 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46546 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46576 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46558 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:19:35,656 - INFO - setting up API-client for environment practice
+2026-03-16 10:19:35,657 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:19:35,657 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:46574 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46546 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46576 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46558 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46548 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:19:39,830 - INFO - setting up API-client for environment practice
+2026-03-16 10:19:39,831 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:19:39,832 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:46546 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46576 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46558 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46548 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46574 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:19:44,690 - INFO - setting up API-client for environment practice
+2026-03-16 10:19:44,691 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:19:44,692 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:46576 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46558 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46548 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46574 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46546 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:19:49,442 - INFO - setting up API-client for environment practice
+2026-03-16 10:19:49,442 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:19:49,443 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:46558 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46548 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46574 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46546 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46576 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:19:54,198 - INFO - setting up API-client for environment practice
+2026-03-16 10:19:54,198 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:19:54,198 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:46548 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46574 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46546 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46576 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46558 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:19:58,957 - INFO - setting up API-client for environment practice
+2026-03-16 10:19:58,958 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:19:58,958 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:46574 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46546 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46576 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46558 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46548 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:20:03,794 - INFO - setting up API-client for environment practice
+2026-03-16 10:20:03,795 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:20:03,796 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:46546 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46576 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46558 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46548 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46574 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:20:09,904 - INFO - setting up API-client for environment practice
+2026-03-16 10:20:09,904 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:20:09,904 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:46576 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46558 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46548 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46574 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46546 - "GET /account/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46546 - "GET /grid/status HTTP/1.1" 200 OK
+2026-03-16 10:20:10,628 - INFO - setting up API-client for environment practice
+2026-03-16 10:20:10,628 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:20:10,628 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:46558 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46548 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46574 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46576 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:20:15,416 - INFO - setting up API-client for environment practice
+2026-03-16 10:20:15,417 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:20:15,418 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:46558 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46548 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46574 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46576 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46546 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:20:20,200 - INFO - setting up API-client for environment practice
+2026-03-16 10:20:20,201 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:20:20,201 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:46548 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46574 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46546 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46576 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46558 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:20:24,962 - INFO - setting up API-client for environment practice
+2026-03-16 10:20:24,963 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:20:24,963 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:46574 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46546 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46576 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46558 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46548 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:20:29,712 - INFO - setting up API-client for environment practice
+2026-03-16 10:20:29,713 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:20:29,714 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:46546 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46576 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46558 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46548 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46574 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:20:34,518 - INFO - setting up API-client for environment practice
+2026-03-16 10:20:34,519 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:20:34,519 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:46576 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46558 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46548 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46574 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46546 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:20:39,320 - INFO - setting up API-client for environment practice
+2026-03-16 10:20:39,321 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:20:39,321 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:46558 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46548 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46574 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46546 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46576 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:20:45,569 - INFO - setting up API-client for environment practice
+2026-03-16 10:20:45,571 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:20:45,572 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:46548 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46574 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46546 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46576 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46558 - "GET /account/summary HTTP/1.1" 200 OK
+2026-03-16 10:20:50,366 - INFO - setting up API-client for environment practice
+2026-03-16 10:20:50,367 - INFO - OandaClient initialized for account: 101-001-18485028-001 using section: oanda-demo
+2026-03-16 10:20:50,367 - INFO - performing request https://api-fxpractice.oanda.com/v3/accounts/101-001-18485028-001/summary
+INFO:     127.0.0.1:46574 - "GET /monitor/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46546 - "GET /account/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46576 - "GET /grid/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46558 - "GET /grid/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46548 - "GET /account/summary HTTP/1.1" 200 OK

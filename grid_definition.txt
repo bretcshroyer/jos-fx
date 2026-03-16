@@ -3,19 +3,19 @@
         "direction": "SHORT",
         "target_profit_pips": 2,
         "max_spread_pips": 4,
-        "grid_min": 1.1680,
-        "grid_max": 1.1740,
+        "grid_min": 1.1400,
+        "grid_max": 1.15980,
         "spacing_pips": 2,
-        "target_order_size": 2000
+        "target_order_size": 1000
     },
     "USD_JPY": {
         "direction": "SHORT",
         "target_profit_pips": 5,
         "max_spread_pips": 4,
-        "grid_min": 150.0,
+        "grid_min": 155.0,
         "grid_max": 160.0,
         "spacing_pips": 4,
-        "target_order_size": 1000
+        "target_order_size": 2000
     },
     "EUR_JPY": {
         "direction": "LONG",
@@ -24,6 +24,6 @@
         "grid_min": 180.0,
         "grid_max": 190.0,
         "spacing_pips": 4,
-        "target_order_size": 1000
+        "target_order_size": 2000
     }
 }

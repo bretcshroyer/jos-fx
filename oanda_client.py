@@ -1,3 +1,4 @@
+import os
 import oandapyV20
 import oandapyV20.endpoints.instruments as instruments
 import oandapyV20.endpoints.orders as orders
@@ -12,6 +13,11 @@ import logging
 
 class OandaClient:
     def __init__(self, config_path='../config/config_v20.ini', config_section='oanda-demo'):
+        if not os.path.isabs(config_path):
+            # Resolve relative to the file where OandaClient is defined
+            base_dir = os.path.dirname(os.path.abspath(__file__))
+            config_path = os.path.abspath(os.path.join(base_dir, config_path))
+            
         config = configparser.ConfigParser()
         config.read(config_path)
         if config_section not in config:

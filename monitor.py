@@ -1,11 +1,12 @@
 import time
 import logging
+from grid_reload import get_live_activity, reload_grid
+import grid_db_manager
 from oanda_client import OandaClient
-from grid_db_manager import sync_grid_orders, init_db
 
 # Configure logging
 logging.basicConfig(
-    level=logging.INFO,
+    level=logging.INFO, 
     format='%(asctime)s - %(levelname)s - %(message)s',
     handlers=[
         logging.FileHandler("monitor.log"),
@@ -13,50 +14,47 @@ logging.basicConfig(
     ]
 )
 
-# Configuration
-INSTRUMENTS = ['EUR_USD']  # Add more instruments as needed
-#INSTRUMENTS = ['EUR_USD','EUR_JPY','USD_JPY']  # Add more instruments as needed
-
-INTERVAL_SECONDS = 60
-CONFIG_SECTION = 'oanda-demo' # Or 'oanda-live'
-
-def main():
+def run_monitor(interval=60):
+    """
+    Main loop to run grid reload tasks periodically.
+    """
     logging.info("Starting Grid Monitor...")
+    grid_db_manager.init_db()
+    client = OandaClient(config_section='oanda-demo')
     
-    # Initialize DB (creates table/adds column if needed)
-    init_db()
-    
-    # Initialize OANDA Client
-    try:
-        client = OandaClient(config_section=CONFIG_SECTION)
-    except Exception as e:
-        logging.error(f"Failed to initialize OandaClient: {e}")
-        return
-
-    logging.info(f"Monitoring instruments: {', '.join(INSTRUMENTS)}")
-    logging.info(f"Sync interval: {INTERVAL_SECONDS} seconds")
-
     try:
         while True:
-            start_time = time.time()
-            
-            for instrument in INSTRUMENTS:
-                try:
-                    sync_grid_orders(client, instrument)
-                except Exception as e:
-                    logging.error(f"Error syncing {instrument}: {e}")
-            
-            # Calculate sleep time to maintain a consistent interval
-            elapsed = time.time() - start_time
-            sleep_time = max(0, INTERVAL_SECONDS - elapsed)
-            
-            if sleep_time > 0:
-                time.sleep(sleep_time)
+            logging.info("--- Starting Monitor Cycle ---")
+            try:
+                # 1. Log Account Metrics
+                grid_db_manager.log_account_metrics(client)
+
+                # 2. Check monitor status for trading
+                with grid_db_manager.get_connection() as conn:
+                    cursor = conn.cursor()
+                    cursor.execute("SELECT value FROM monitor_config WHERE key = 'status'")
+                    row = cursor.fetchone()
+                    if not row or row[0] != 'running':
+                        logging.info("Monitor is paused. Skipping cycle.")
+                        time.sleep(10)
+                        continue
+
+                logging.info("Checking for live activity...")
+                get_live_activity()
                 
+                logging.info("Reloading grid...")
+                reload_grid()
+                
+            except Exception as e:
+                logging.error(f"Error during monitor cycle: {e}")
+            
+            logging.info(f"Cycle complete. Sleeping for {interval} seconds...")
+            time.sleep(interval)
+            
     except KeyboardInterrupt:
         logging.info("Monitor stopped by user.")
     except Exception as e:
-        logging.error(f"Monitor crashed: {e}")
+        logging.error(f"Unexpected error in monitor loop: {e}")
 
 if __name__ == "__main__":
-    main()
+    run_monitor()

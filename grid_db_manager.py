@@ -1,11 +1,15 @@
 import sqlite3
 import logging
+import json
+import os
 from datetime import datetime
 
 # Configure logging
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
 
-DB_NAME = 'oanda_grid.db'
+import os
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DB_NAME = os.path.join(BASE_DIR, 'oanda_grid.db')
 
 # Constants for pip calculation (matching grid_setup.py)
 PIP_VALUES = {
@@ -67,6 +71,30 @@ def init_db():
                 status TEXT NOT NULL
             )
         ''')
+        
+        cursor.execute('''
+            CREATE TABLE IF NOT EXISTS account_metrics (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+                nav DECIMAL(15, 5),
+                balance DECIMAL(15, 5),
+                unrealized_pnl DECIMAL(15, 5),
+                realized_pnl DECIMAL(15, 5),
+                margin_used DECIMAL(15, 5),
+                margin_available DECIMAL(15, 5),
+                net_positions TEXT
+            )
+        ''')
+        
+        cursor.execute('''
+            CREATE TABLE IF NOT EXISTS monitor_config (
+                key TEXT PRIMARY KEY,
+                value TEXT
+            )
+        ''')
+        
+        # Initialize monitor status if not present
+        cursor.execute("INSERT OR IGNORE INTO monitor_config (key, value) VALUES ('status', 'running')")
         # Check if tp_price column exists (for backward compatibility)
         cursor.execute("PRAGMA table_info(grid_orders)")
         columns = [column[1] for column in cursor.fetchall()]
@@ -262,6 +290,44 @@ def sync_grid_orders(client, instrument, tp_pips=None):
                 conn.commit()
         except Exception as e:
             logging.error(f"Failed to recreate order at {price:.5f}: {e}")
+
+def log_account_metrics(client):
+    """
+    Fetches account summary and logs metrics to the DB.
+    """
+    try:
+        summary = client.get_account_summary()
+        
+        nav = float(summary.get('NAV', 0))
+        balance = float(summary.get('balance', 0))
+        unrealized_pnl = float(summary.get('unrealizedPL', 0))
+        realized_pnl = float(summary.get('pl', 0))
+        margin_used = float(summary.get('marginUsed', 0))
+        margin_available = float(summary.get('marginAvailable', 0))
+        
+        # Positions
+        positions = client.get_open_positions()
+        net_positions = []
+        for p in positions:
+            instr = p.get('instrument')
+            long_units = int(p.get('long', {}).get('units', 0))
+            short_units = int(p.get('short', {}).get('units', 0))
+            net = long_units + short_units
+            if net != 0:
+                net_positions.append({"instrument": instr, "net": net})
+        
+        with get_connection() as conn:
+            cursor = conn.cursor()
+            cursor.execute('''
+                INSERT INTO account_metrics (nav, balance, unrealized_pnl, realized_pnl, margin_used, margin_available, net_positions)
+                VALUES (?, ?, ?, ?, ?, ?, ?)
+            ''', (nav, balance, unrealized_pnl, realized_pnl, margin_used, margin_available, json.dumps(net_positions)))
+            conn.commit()
+        
+        logging.info(f"Logged account metrics for {summary.get('id','')}: NAV={nav}, Unrealized PnL={unrealized_pnl}")
+        
+    except Exception as e:
+        logging.error(f"Error logging account metrics: {e}")
 
 if __name__ == "__main__":
     init_db()

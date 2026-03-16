@@ -1,0 +1,14 @@
+For the live money test:
+start with $1000 equity
+Don't let margin get above $500, otherwise start closing positions
+Target $100 units/rung.  80 rungs in grid, 60-140 is the price
+
+
+When initially loading the grid, calculate the required number of rungs
+Maybe change the config file to use the starting units at the smallest rung?
+
+Put button on page to reset all positions?
+    -close all positions
+    -clear all orders
+    -empty the database
+    
